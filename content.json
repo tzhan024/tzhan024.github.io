@@ -1,0 +1,81 @@
+{
+  "site": {
+    "language": "en",
+    "title": "Tinghui Zhang — Computer Science, University of Florida",
+    "description": "Tinghui Zhang, Computer Science PhD student at the University of Florida. Research on prompt compression, multimodal reasoning and data management.",
+    "footer": "© {year} {name}"
+  },
+  "profile": {
+    "name": "Tinghui Zhang",
+    "email": "tinghuizhang97@gmail.com",
+    "photo": {
+      "src": "/images/tinghui.jpeg",
+      "position": "50% 35%"
+    },
+    "bio": [
+      "I’m a PhD student in Computer Science at the [University of Florida](https://www.ufl.edu/), advised by [Dr. Daisy Zhe Wang](https://dsr.cise.ufl.edu/daisyw/index.html).",
+      "My research focuses on improving the efficiency and reasoning capabilities of large language models, with particular interests in prompt compression, multimodal reasoning, and LLM-based query processing."
+    ],
+    "links": [
+      {
+        "label": "Email",
+        "icon": "email",
+        "url": "mailto:{email}"
+      },
+      {
+        "label": "Google Scholar",
+        "icon": "scholar",
+        "url": "https://scholar.google.com/citations?user=Y5m8Qx0AAAAJ"
+      },
+      {
+        "label": "GitHub",
+        "icon": "github",
+        "url": "https://github.com/tzhan024"
+      },
+      {
+        "label": "LinkedIn",
+        "icon": "linkedin",
+        "url": "https://www.linkedin.com/in/tinghui-zhang-a849731a9/"
+      }
+    ]
+  },
+  "cv": {
+    "enabled": true,
+    "url": "",
+    "subtitle": "Computer Science · University of Florida · Gainesville, FL"
+  },
+  "sections": [
+    "publication.json",
+    "education.json",
+    "experience.json",
+    {
+      "id": "contact",
+      "title": "Get in touch",
+      "nav": "Contact",
+      "layout": "contact",
+      "showInCV": false,
+      "description": "For research collaborations or internship opportunities, email me at"
+    }
+  ],
+  "ui": {
+    "navigation": "Main navigation",
+    "about": "About",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "dark": "Switch to dark mode",
+    "light": "Switch to light mode",
+    "cv": "View CV",
+    "print": "Print / Save PDF",
+    "close": "Close dialog",
+    "all": "All",
+    "filter": "Filter",
+    "bibtex": "BibTeX",
+    "copyCitation": "Copy BibTeX",
+    "copied": "Copied",
+    "copyEmail": "Copy email address",
+    "emailCopied": "Email address copied",
+    "manualCopy": "Copy this text",
+    "backToTop": "Back to top",
+    "photoAlt": "Portrait of {name}"
+  }
+}
