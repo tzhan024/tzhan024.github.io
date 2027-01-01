@@ -1,0 +1,24 @@
+{
+  "id": "education",
+  "title": "Education",
+  "layout": "timeline",
+  "cvOrder": 1,
+  "items": [
+    {
+      "date": "Expected May 2028",
+      "title": "PhD in Computer Science",
+      "organization": "University of Florida",
+      "description": "Advised by Dr. Daisy Zhe Wang."
+    },
+    {
+      "date": "May 2023",
+      "title": "MS in Computer Science",
+      "organization": "University of Florida"
+    },
+    {
+      "date": "Aug 2020",
+      "title": "BS in Computer Science",
+      "organization": "Florida International University"
+    }
+  ]
+}

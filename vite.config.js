@@ -1,8 +1,27 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { readFileSync } from 'node:fs'
 
-// https://vite.dev/config/
+const escapeHtml = (value) =>
+  String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;')
+
 export default defineConfig({
-  plugins: [react()],
-  base: '/'  // <-- add this
+  base: '/',
+  plugins: [
+    react(),
+    {
+      name: 'portfolio-metadata',
+      apply: 'build',
+      transformIndexHtml(html) {
+        const { site } = JSON.parse(readFileSync(new URL('./public/content.json', import.meta.url)))
+        return html
+          .replace('<html>', () => '<html lang="' + escapeHtml(site.language) + '">')
+          .replace('<title></title>', () => '<title>' + escapeHtml(site.title) + '</title>')
+          .replace(
+            'name="description" content=""',
+            () => 'name="description" content="' + escapeHtml(site.description) + '"'
+          )
+      },
+    },
+  ],
 })

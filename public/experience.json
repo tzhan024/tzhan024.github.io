@@ -1,0 +1,66 @@
+{
+  "id": "experience",
+  "title": "Experience",
+  "layout": "timeline",
+  "cvOrder": 3,
+  "items": [
+    {
+      "date": "Aug 2024 – Present",
+      "title": "Teaching Assistant",
+      "organization": "University of Florida",
+      "bullets": [
+        "Assist with **Data Engineering** (CIS6930), **Databases** (CIS4301), and **Data Structures** (COP3530).",
+        "Design and deploy autograders on **Gradescope**.",
+        "Lead discussion sections for Data Structures.",
+        "Grade assignments and proctor exams."
+      ]
+    },
+    {
+      "date": "Jan – May 2024",
+      "title": "(OPS) Research Assistant",
+      "organization": "University of Florida",
+      "bullets": [
+        "Ran experiments with faculty and students in the lab.",
+        "Designed algorithms and experiments for **prompt compression**.",
+        "Generated scene graphs and object masks for video analysis.",
+        "Maintained a web demo on the lab server."
+      ],
+      "tech": "Tech used: Python, FastAPI, Flask, Docker, Git/GitHub, Transformers, OpenAI API"
+    },
+    {
+      "date": "Jun – Aug 2023",
+      "title": "Software Development Engineer",
+      "organization": "Kaseya",
+      "bullets": [
+        "Built backend API endpoints with **FastAPI**.",
+        "Configured **Overmind** to run the frontend and backend together.",
+        "Set up **Travis CI** for the GitHub repository.",
+        "Designed interfaces in **Figma** and implemented them in React.",
+        "Wrote unit and integration tests for the backend and used **Testcontainers** to create a test database."
+      ],
+      "tech": "Tech used: Python, FastAPI, React, MySQL, Docker, Git/GitHub, Jira, Travis CI, Figma"
+    },
+    {
+      "date": "Mar – Jun 2021",
+      "title": "Mobile App Developer",
+      "organization": "Pombo",
+      "bullets": [
+        "Set up the mobile app on GitHub using **React Native** and **Expo**.",
+        "Built screens that sent HTTP requests to REST APIs and displayed the JSON responses.",
+        "Led the beta release by building an Android APK and distributing the iOS app through **TestFlight**."
+      ],
+      "tech": "Tech used: JavaScript, Expo, React Native, Git/GitHub"
+    },
+    {
+      "date": "Dec 2020 – Feb 2021",
+      "title": "Software Engineer Intern",
+      "organization": "RelayMile",
+      "description": "Remote full-stack web development internship.",
+      "bullets": [
+        "Improved the website’s layout and styling with **React** and **TypeScript**.",
+        "Connected frontend features to backend APIs."
+      ],
+      "tech": "Tech used: React, TypeScript, JavaScript, HTML, Git/GitHub"
+    }
+  ]
+}

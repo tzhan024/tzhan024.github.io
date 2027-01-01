@@ -1,68 +1,86 @@
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  --bg: #fff;
+  --ink: #111318;
+  --muted: #424955;
+  --light: #5b6371;
+  --line: #dfe3ea;
+  --blue: #204ff0;
+  --hover: #eef2fa;
+  --serif: Georgia, 'Times New Roman', serif;
+  --head: 86px;
+  color-scheme: light;
 }
-
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
+:root.dark {
+  --bg: #10131b;
+  --ink: #f2f5fd;
+  --muted: #c3cad6;
+  --light: #abb4c4;
+  --line: #2a3241;
+  --blue: #83a9ff;
+  --hover: #202839;
+  color-scheme: dark;
 }
-a:hover {
-  color: #535bf2;
+* {
+  box-sizing: border-box;
 }
-
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--head);
+}
 body {
   margin: 0;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100vh;
+  color: var(--ink);
+  background: var(--bg);
+  font:
+    1rem/1.55 'Helvetica Neue',
+    Helvetica,
+    Arial,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
-
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
-}
-
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
+button,
+a,
+summary {
+  font: inherit;
+  color: inherit;
   cursor: pointer;
-  transition: border-color 0.25s;
+  text-decoration: none;
+  transition:
+    color 0.18s,
+    background 0.18s,
+    border-color 0.18s;
+  touch-action: manipulation;
 }
-button:hover {
-  border-color: #646cff;
+button {
+  border: none;
+  background: none;
+  padding: 0;
 }
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
+button:hover,
+a:hover,
+summary:hover {
+  color: var(--blue);
 }
-
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
-  }
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 4px;
+}
+::selection {
+  color: #fff;
+  background: #244cea;
+}
+svg {
+  width: 1.3rem;
+  height: 1.3rem;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+  flex: none;
+}
+.symbols {
+  position: absolute;
+  width: 0;
+  height: 0;
 }
