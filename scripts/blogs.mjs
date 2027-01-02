@@ -11,6 +11,18 @@ const types = {
 }
 const filled = (value) => typeof value === 'string' && value.trim() !== ''
 
+// Keep the original string as a fallback. Never copy arbitrary source fields to public JSON.
+function translations(source, ...keys) {
+  const result = {}
+  for (const key of keys) {
+    for (const suffix of ['En', 'Zh']) {
+      const name = key + suffix
+      if (filled(source[name])) result[name] = source[name]
+    }
+  }
+  return result
+}
+
 // The source folder stays outside public/. Both Vite modes use the same allowlist.
 export function scanBlogs(root = process.cwd()) {
   const dir = resolve(root, 'blogs')
@@ -44,6 +56,15 @@ export function scanBlogs(root = process.cwd()) {
       fail('use YYYY-MM or YYYY-MM-DD for date')
     }
     if (!Array.isArray(tags) || !tags.every(filled)) fail('tags must be a list of strings')
+    // Accept older posts with keyed translations, but always publish aligned arrays.
+    let { tagsZh } = post
+    if (tagsZh && typeof tagsZh === 'object' && !Array.isArray(tagsZh)) {
+      const previous = tagsZh
+      tagsZh = tags.map((tag) => Object.hasOwn(previous, tag) ? previous[tag] : tag)
+    }
+    if (tagsZh !== undefined &&
+        (!Array.isArray(tagsZh) || tagsZh.length !== tags.length || !tagsZh.every(filled)))
+      fail('tagsZh must contain one non-empty Chinese label for each tag, in the same order')
     if (!Array.isArray(body) || !body.length) fail('body must be a non-empty list')
     let cover
     const blocks = body.map((block, i) => {
@@ -54,8 +75,8 @@ export function scanBlogs(root = process.cwd()) {
         ['text', 'image', 'title'].filter((k) => k in block).length !== 1
       )
         fail(at + 'needs exactly one of text, image or title')
-      if (filled(block.text)) return { text: block.text }
-      if (filled(block.title)) return { title: block.title }
+      if (filled(block.text)) return { text: block.text, ...translations(block, 'text') }
+      if (filled(block.title)) return { title: block.title, ...translations(block, 'title') }
       let { image, alt = '', caption = '' } = block
       if (!filled(image) || typeof alt !== 'string' || typeof caption !== 'string')
         fail(at + 'invalid block')
@@ -78,9 +99,15 @@ export function scanBlogs(root = process.cwd()) {
       if (block.cover === true || !cover) {
         cover = image
       }
-      return { image, alt: alt || caption || title, caption, width: block.width }
+      return {
+        image, alt: alt || caption || title, caption, width: block.width,
+        ...translations(block, 'caption', 'alt'),
+      }
     })
-    const summary = { slug, title, date, tags, description, cover }
+    const summary = {
+      slug, title, date, tags, description, cover, ...translations(post, 'title', 'description'),
+      ...(tagsZh ? { tagsZh } : {}),
+    }
     index.push(summary)
     files.set('posts/' + entry.name, { json: JSON.stringify({ ...summary, body: blocks }) })
   }

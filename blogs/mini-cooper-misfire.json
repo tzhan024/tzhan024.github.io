@@ -1,131 +1,169 @@
 {
   "title": "MINI Cooper 发动机失火的排查与维修",
+  "titleEn": "Tracking Down a Misfire in My MINI Cooper",
   "show": true,
   "tags": ["Cars", "Repairs"],
+  "tagsZh": ["汽车", "维修"],
   "date": "2026-05",
   "body": [
     {
-      "text": "大概从 2026 年年初开始，我的这辆 2012 款 MINI Cooper Clubman 逐渐出现了发动机失火（Misfire）的现象。"
+      "text": "大概从 2026 年年初开始，我的这辆 2012 款 MINI Cooper Clubman 逐渐出现了发动机失火（Misfire）的现象。",
+      "textEn": "Early in 2026, my 2012 MINI Cooper Clubman started to misfire."
     },
     {
-      "text": "最初的症状并不明显，主要表现为怠速状态下偶尔出现不规律的抖动，尤其是在等红灯、挂着 D 挡踩刹车的时候。打开空调后，抖动会更加明显，而当车速超过 30 mph 后，一切又似乎恢复了正常。"
+      "text": "最初的症状并不明显，主要表现为怠速状态下偶尔出现不规律的抖动，尤其是在等红灯、挂着 D 挡踩刹车的时候。打开空调后，抖动会更加明显，而当车速超过 30 mph 后，一切又似乎恢复了正常。",
+      "textEn": "It was subtle at first. Every so often, the engine would stumble at idle, usually when I was sitting at a red light with the car in Drive and my foot on the brake. Turning on the A/C made it more noticeable. Once I got past 30 mph, everything seemed fine again."
     },
     {
-      "text": "这种抖动很难用语言准确描述。如果非要打个比方，大概就像是一个用了很多年的花洒，部分出水孔被水垢堵住了，水流时不时地断续一下。"
+      "text": "这种抖动很难用语言准确描述。如果非要打个比方，大概就像是一个用了很多年的花洒，部分出水孔被水垢堵住了，水流时不时地断续一下。",
+      "textEn": "It’s hard to describe what that felt like. The closest thing I can think of is an old showerhead with a few holes clogged up with limescale. Every now and then, the water sputters."
     },
     {
-      "text": "更麻烦的是，此时车辆并没有任何故障码。"
+      "text": "更麻烦的是，此时车辆并没有任何故障码。",
+      "textEn": "To make things more difficult, the car hadn’t logged a single fault code."
     },
     {
-      "title": "初步排查"
+      "title": "初步排查",
+      "titleEn": "Where to start?"
     },
     {
-      "text": "起初，我也怀疑过是不是发动机机脚胶老化导致的。但考虑到这种抖动并不连续，也没有明显的规律，而且偶尔还能观察到转速表指针瞬间下降几十转，我逐渐将怀疑的方向转向了点火系统。"
+      "text": "起初，我也怀疑过是不是发动机机脚胶老化导致的。但考虑到这种抖动并不连续，也没有明显的规律，而且偶尔还能观察到转速表指针瞬间下降几十转，我逐渐将怀疑的方向转向了点火系统。",
+      "textEn": "My first thought was a worn engine mount. But the shaking came and went with no real pattern, and every so often I’d catch the tach needle dipping by a few dozen rpm. I started to suspect the ignition system."
     },
     {
-      "text": "此时，这辆车的里程刚刚超过 53,000 miles（约 85,000 公里）。虽然里程并不算高，但毕竟已经是一辆有着 14 年车龄的老车了，而且从未更换过火花塞。"
+      "text": "此时，这辆车的里程刚刚超过 53,000 miles（约 85,000 公里）。虽然里程并不算高，但毕竟已经是一辆有着 14 年车龄的老车了，而且从未更换过火花塞。",
+      "textEn": "The car had just passed 53,000 miles (about 85,000 km). That’s pretty low mileage, but the car was 14 years old and still on its original spark plugs."
     },
     {
-      "text": "于是，火花塞自然成为了第一个排查对象。"
+      "text": "于是，火花塞自然成为了第一个排查对象。",
+      "textEn": "The plugs seemed like a good place to start."
     },
     {
-      "title": "意料之外的漏油"
+      "title": "意料之外的漏油",
+      "titleEn": "An unexpected oil leak"
     },
     {
-      "text": "然而，在检查火花塞的过程中，我发现了一个更加严重的问题。"
+      "text": "然而，在检查火花塞的过程中，我发现了一个更加严重的问题。",
+      "textEn": "When I went to check the spark plugs, I found a bigger problem."
     },
     {
-      "text": "气门室盖（Valve Cover）出现了漏油，机油已经渗入火花塞井。其中一缸的情况最为严重，整个火花塞几乎完全浸泡在机油里，点火线圈也未能幸免。"
+      "text": "气门室盖（Valve Cover）出现了漏油，机油已经渗入火花塞井。其中一缸的情况最为严重，整个火花塞几乎完全浸泡在机油里，点火线圈也未能幸免。",
+      "textEn": "The valve cover was leaking oil into the spark plug wells. Cylinder 1 was by far the worst. The spark plug was almost completely submerged in oil, and the ignition coil had gotten a soaking too."
     },
     {
       "image": "images/mini-cooper-misfire/IMG_1852.JPG",
       "caption": "一缸火花塞井的漏油情况",
-      "width": "60%"
+      "width": "60%",
+      "captionEn": "Oil in the spark plug well for cylinder 1"
     },
     {
       "image": "images/mini-cooper-misfire/IMG_1854.JPG",
       "caption": "一缸火花塞井的漏油情况",
-      "width": "60%"
+      "width": "60%",
+      "captionEn": "Another look inside the spark plug well for cylinder 1"
     },
     {
       "image": "images/mini-cooper-misfire/IMG_1853.JPG",
       "caption": "其他火花塞井的漏油情况",
-      "width": "60%"
+      "width": "60%",
+      "captionEn": "Oil in the other spark plug wells"
     },
     {
-      "text": "于是，这次原本计划中的火花塞更换，也顺理成章地变成了气门室盖垫和四个火花塞的更换。"
+      "text": "于是，这次原本计划中的火花塞更换，也顺理成章地变成了气门室盖垫和四个火花塞的更换。",
+      "textEn": "So much for a simple spark plug change. I now had a valve cover gasket to replace along with all four plugs."
     },
     {
-      "title": "维修过程"
+      "title": "维修过程",
+      "titleEn": "Getting to work"
     },
     {
-      "text": "气门室盖这边，我最后用的是**原厂气门室盖**，配了一套新的**气门室盖垫（Valve Cover Gasket）**。"
+      "text": "气门室盖这边，我最后用的是**原厂气门室盖**，配了一套新的**气门室盖垫（Valve Cover Gasket）**。",
+      "textEn": "I ended up using the **original MINI valve cover** with a new **valve cover gasket set**."
     },
     {
-      "text": "要拆气门室盖，得先给它腾出空间。等发动机冷却、点火开关关闭后，先拆下空滤盒和四支点火线圈，再松开固定在盖子上的线束，断开相关插头、搭铁线和曲轴箱通风管。把这些都移开，卸下固定螺栓，就可以把气门室盖抬起来了。"
+      "text": "要拆气门室盖，得先给它腾出空间。等发动机冷却、点火开关关闭后，先拆下空滤盒和四支点火线圈，再松开固定在盖子上的线束，断开相关插头、搭铁线和曲轴箱通风管。把这些都移开，卸下固定螺栓，就可以把气门室盖抬起来了。",
+      "textEn": "First I had to make room to get the cover off. With the ignition off and the engine cool, I removed the air filter housing and all four ignition coils. Then I unclipped the wiring harness from the cover and disconnected the electrical connectors, ground wires, and crankcase vent hose. With everything out of the way, I could undo the bolts and lift the cover off."
     },
     {
       "image": "images/mini-cooper-misfire/IMG_1991.JPG",
       "caption": "取下气门室盖后的发动机内部",
       "width": "60%",
-      "cover": true
+      "cover": true,
+      "captionEn": "Inside the engine with the valve cover off"
     },
     {
-      "text": "把盖子翻过来，就能看到沿着外沿走的一大圈密封垫。再往里看，四个火花塞井周围也各有一圈密封。这次一缸的火花塞都快泡在机油里了，所以换垫子的时候，我格外留意井口周围这几圈。"
+      "text": "把盖子翻过来，就能看到沿着外沿走的一大圈密封垫。再往里看，四个火花塞井周围也各有一圈密封。这次一缸的火花塞都快泡在机油里了，所以换垫子的时候，我格外留意井口周围这几圈。",
+      "textEn": "Flip the cover over and you’ll see a large gasket running around the outer edge. Farther in, there’s a separate seal around each of the four spark plug wells. Given how much oil I’d found in the first well, I paid particular attention to those four seals."
     },
     {
-      "text": "先取下原厂盖上的旧垫子和火花塞井密封圈，把盖子上的凹槽和缸盖上的密封面清理干净，再把新垫子和密封圈沿着各自的凹槽一点点按进去。装回去之前，还得把盖子翻过来再看一眼，确认垫子都稳稳地卡在槽里，尤其是几个拐角。"
+      "text": "先取下原厂盖上的旧垫子和火花塞井密封圈，把盖子上的凹槽和缸盖上的密封面清理干净，再把新垫子和密封圈沿着各自的凹槽一点点按进去。装回去之前，还得把盖子翻过来再看一眼，确认垫子都稳稳地卡在槽里，尤其是几个拐角。",
+      "textEn": "I pulled the old gasket and seals off the original cover, cleaned the grooves in the cover and the mating surface on the cylinder head, then worked the new gasket and seals into their grooves a little at a time. Before putting the cover back on, I flipped it over once more to make sure everything was still seated, especially at the corners."
     },
     {
-      "text": "这里记一下这台 **N16 发动机**的拧紧顺序和扭矩，方便以后翻出来看。气门室盖上的 13 颗螺栓先用手带上螺纹，再按维修手册（11 12 000）示意图中 1 到 13 的顺序逐一拧紧。每颗螺栓的规定扭矩是 **10 N·m（约 89 in·lb）**。用英制扭矩扳手的话，注意这里的单位是磅力英寸。"
+      "text": "这里记一下这台 **N16 发动机**的拧紧顺序和扭矩，方便以后翻出来看。气门室盖上的 13 颗螺栓先用手带上螺纹，再按维修手册（11 12 000）示意图中 1 到 13 的顺序逐一拧紧。每颗螺栓的规定扭矩是 **10 N·m（约 89 in·lb）**。用英制扭矩扳手的话，注意这里的单位是磅力英寸。",
+      "textEn": "I’m writing down the tightening sequence and torque for my **N16 engine** here so I can find them next time. I started all 13 valve cover bolts by hand, then tightened them in the order marked 1 through 13 in the service manual diagram (11 12 000). The specified torque for each bolt is **10 N·m (about 89 in·lb)**. If you’re using an imperial torque wrench, that’s inch-pounds."
     },
     {
       "image": "images/mini-cooper-misfire/IMG_0067.PNG",
       "caption": "气门室盖螺丝拧紧顺序",
-      "width": "60%"
+      "width": "60%",
+      "captionEn": "Valve cover bolt tightening sequence"
     },
     {
       "image": "images/mini-cooper-misfire/IMG_1990.JPG",
       "caption": "气门室盖螺栓扭矩",
-      "width": "60%"
+      "width": "60%",
+      "captionEn": "Torque specification for the valve cover bolts"
     },
     {
-      "text": "再说说换火花塞。像一缸这样，火花塞井里积了那么多机油，反倒不能急着拧松火花塞。趁旧火花塞还堵着井底的孔，先把积油吸出来，再清理掉井里的脏东西，免得拆下火花塞时一起掉进气缸里。"
+      "text": "再说说换火花塞。像一缸这样，火花塞井里积了那么多机油，反倒不能急着拧松火花塞。趁旧火花塞还堵着井底的孔，先把积油吸出来，再清理掉井里的脏东西，免得拆下火花塞时一起掉进气缸里。",
+      "textEn": "Back to the spark plugs. With that much oil in the first well, I had to leave the old plug in place a little longer. While it was still sealing the hole at the bottom, I suctioned out the oil and cleaned out the debris so none of it would fall into the cylinder when I removed the plug."
     },
     {
       "image": "images/mini-cooper-misfire/IMG_1983.JPG",
       "caption": "换下来的旧火花塞",
-      "width": "60%"
+      "width": "60%",
+      "captionEn": "The old spark plugs"
     },
     {
-      "text": "这次买的新火花塞是十二角的，拆装时可以用 **14 mm 十二角薄壁火花塞套筒**。安装时，先用手转动接长杆，让火花塞顺着螺纹旋入，直到密封垫圈贴住座面。如果刚拧了几圈就有明显阻力，先退出来重新对正，别直接上扳手硬拧。"
+      "text": "这次买的新火花塞是十二角的，拆装时可以用 **14 mm 十二角薄壁火花塞套筒**。安装时，先用手转动接长杆，让火花塞顺着螺纹旋入，直到密封垫圈贴住座面。如果刚拧了几圈就有明显阻力，先退出来重新对正，别直接上扳手硬拧。",
+      "textEn": "The new plugs I bought take a **14 mm thin-wall, 12-point spark plug socket**. I turned the extension by hand to thread each plug in until the sealing washer touched the seat. If you feel resistance after just a few turns, back the plug out and line it up again. Don’t force it with the wrench."
     },
     {
-      "text": "以我之前查过的 **Bosch ZR6SPP302** 为例，螺纹保持清洁干燥，不涂机油或防咬合剂，最后用扭矩扳手拧到 **23 N·m（约 17 ft·lb）**。换用其他型号时，要核对对应的安装规格。"
+      "text": "以我之前查过的 **Bosch ZR6SPP302** 为例，螺纹保持清洁干燥，不涂机油或防咬合剂，最后用扭矩扳手拧到 **23 N·m（约 17 ft·lb）**。换用其他型号时，要核对对应的安装规格。",
+      "textEn": "For the **Bosch ZR6SPP302** I’d looked up, the threads should be clean and dry, with no oil or anti-seize. The final torque is **23 N·m (about 17 ft·lb)**. If you’re using a different plug, check the specs for that particular model."
     },
     {
-      "text": "装回点火线圈，接好搭铁线、线束插头和通风管，再把空滤盒装回去。至于失火的问题，我最在意的还是等红灯时开着空调，车会不会突然抖动甚至熄火。"
+      "text": "装回点火线圈，接好搭铁线、线束插头和通风管，再把空滤盒装回去。至于失火的问题，我最在意的还是等红灯时开着空调，车会不会突然抖动甚至熄火。",
+      "textEn": "I put the coils back in, reconnected the ground wires, wiring harness, and vent hose, then reinstalled the air filter housing. What I really wanted to know was what would happen the next time I sat at a red light with the A/C on. Would the engine still stumble, or even stall?"
     },
     {
-      "title": "问题解决了吗？"
+      "title": "问题解决了吗？",
+      "titleEn": "Did that fix it?"
     },
     {
-      "text": "更换完成后，发动机的抖动确实得到了非常明显的改善。"
+      "text": "更换完成后，发动机的抖动确实得到了非常明显的改善。",
+      "textEn": "The engine ran noticeably smoother after the repair."
     },
     {
-      "text": "但并没有完全消失。"
+      "text": "但并没有完全消失。",
+      "textEn": "But the stumble was still there."
     },
     {
-      "text": "在发动机运行一段时间后，尤其是打开空调的情况下，依然能够感受到偶发的、不规律的抖动。虽然程度已经比之前轻了很多，但对于每天都在驾驶这辆车的我来说，还是能够清晰地察觉到。"
+      "text": "在发动机运行一段时间后，尤其是打开空调的情况下，依然能够感受到偶发的、不规律的抖动。虽然程度已经比之前轻了很多，但对于每天都在驾驶这辆车的我来说，还是能够清晰地察觉到。",
+      "textEn": "Once the engine had been running for a while, especially with the A/C on, I could still feel that occasional hiccup. It was much milder now, but I drive this car every day. I could tell."
     },
     {
-      "text": "直到五月底，我终于查到了一缸失火的记录。"
+      "text": "直到五月底，我终于查到了一缸失火的记录。",
+      "textEn": "It took until the end of May for me to finally find a record of a misfire on cylinder 1."
     },
     {
-      "text": "巧合的是，一缸恰好也是此前漏油最严重的那个气缸。"
+      "text": "巧合的是，一缸恰好也是此前漏油最严重的那个气缸。",
+      "textEn": "That was the very cylinder where I’d found the most oil."
     },
     {
-      "text": "至此，排查的重点便落到了那支曾经长时间浸泡在机油中的点火线圈（Ignition Coil）上。于是在更换了一缸点火线圈后彻底解决了问题。"
+      "text": "至此，排查的重点便落到了那支曾经长时间浸泡在机油中的点火线圈（Ignition Coil）上。于是在更换了一缸点火线圈后彻底解决了问题。",
+      "textEn": "That left me looking at the ignition coil that had spent so long soaking in it. I replaced the coil on cylinder 1, and the stumble was gone for good."
     }
   ]
 }

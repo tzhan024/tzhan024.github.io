@@ -6,5 +6,17 @@
   "empty": "No posts yet.",
   "missing": "Post not found",
   "loading": "Loading…",
-  "error": "Unable to load posts. Please refresh the page."
+  "error": "Unable to load posts. Please refresh the page.",
+  "zh": {
+    "title": "研究之外",
+    "intro": "这里记着我修车、拆电脑的经历，也写写去各地开会时，沿途见到的人和风景。",
+    "back": "全部文章",
+    "home": "返回首页",
+    "empty": "暂无文章。",
+    "missing": "找不到这篇文章",
+    "loading": "加载中…",
+    "error": "文章加载失败，请刷新页面。",
+    "all": "全部",
+    "filter": "按分类筛选"
+  }
 }

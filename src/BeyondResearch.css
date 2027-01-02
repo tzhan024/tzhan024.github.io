@@ -140,3 +140,51 @@ main.wrap.journal {
   font-size: clamp(1.35rem, 1.4vw, 2rem);
   margin: 1.4em 0 0.5em;
 }
+
+.journal-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 0.75rem;
+  flex-wrap: wrap;
+}
+.journal-language {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.26em;
+  margin-left: auto;
+  font-size: var(--regular, 1rem);
+  color: var(--light);
+  white-space: nowrap;
+}
+.journal-language span {
+  opacity: 0.55;
+}
+.journal-language button {
+  min-height: 2rem;
+  min-width: 2rem;
+  position: relative;
+  font-weight: 500;
+}
+.journal-language button[aria-pressed='true'] {
+  color: var(--blue);
+}
+.journal-language button[aria-pressed='true']::after {
+  content: '';
+  position: absolute;
+  height: 2px;
+  background: currentColor;
+  width: 1.3em;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.journal-language button[lang='zh']::after {
+  width: 2em;
+}
+@media (max-width: 800px) {
+  .journal-language button {
+    min-height: 2.5rem;
+    min-width: 2.5rem;
+  }
+}
