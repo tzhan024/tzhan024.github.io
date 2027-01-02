@@ -1,3 +1,4 @@
+import { blogPlugin } from './scripts/blogs.mjs'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { readFileSync } from 'node:fs'
@@ -9,6 +10,7 @@ export default defineConfig({
   base: '/',
   plugins: [
     react(),
+    blogPlugin(),
     {
       name: 'portfolio-metadata',
       apply: 'build',

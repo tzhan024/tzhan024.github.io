@@ -1,0 +1,20 @@
+{
+  "show": false,
+  "title": "When does that rattle start?",
+  "tags": [
+    "Cars",
+    "Repairs"
+  ],
+  "description": "A short checklist for describing a car noise while it’s still fresh in my mind.",
+  "body": [
+    {
+      "text": "**When did it start?** A cold start and the end of a long drive give very different clues. It helps to write down whether the car was idling, moving, or rolling over a bump."
+    },
+    {
+      "text": "**Where did it seem to come from?** Even “somewhere behind the glove box” gives me a place to start."
+    },
+    {
+      "text": "**What changed just before it stopped?** Sometimes a detail as small as the cabin fan switching off is the most useful part of the note."
+    }
+  ]
+}

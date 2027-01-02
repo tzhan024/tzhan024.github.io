@@ -1,0 +1,21 @@
+{
+  "show": false,
+  "title": "The tiny hinge under my Alt key",
+  "tags": [
+    "Computers",
+    "Repairs"
+  ],
+  "date": "2026-12",
+  "description": "The keycap on my ASUS Zephyrus M15 was fine. A tiny tab on the hinge underneath it had snapped off.",
+  "body": [
+    {
+      "text": "A search for a GU502LU keyboard turns up plenty of complete assemblies. That’s a lot of keyboard to replace for a single broken tab."
+    },
+    {
+      "text": "The useful search term turned out to be **scissor hinge**. It’s the little folding mechanism between the keycap and the keyboard."
+    },
+    {
+      "text": "The photo I wanted to see in a parts listing was the underside of the key. Two Alt keys can look identical from above, and that tells me very little about where the clips attach."
+    }
+  ]
+}

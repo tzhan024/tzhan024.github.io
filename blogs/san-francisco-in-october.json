@@ -1,0 +1,28 @@
+{
+  "show": false,
+  "title": "San Francisco in October",
+  "date": "2026-10",
+  "tags": [
+    "Conferences",
+    "Travel"
+  ],
+  "description": "A few moments from my conference trip to San Francisco.",
+  "body": [
+    {
+      "text": "在这里写下会议中最难忘的一次交流。"
+    },
+    {
+      "image": "images/sf-conference.jpg",
+      "alt": "会议现场",
+      "caption": "在这里填写会议名称和地点。"
+    },
+    {
+      "text": "在这里写下散会后在旧金山的见闻。"
+    },
+    {
+      "image": "images/sf-walk.jpg",
+      "alt": "旧金山街景",
+      "caption": "在这里填写照片背后的故事。"
+    }
+  ]
+}

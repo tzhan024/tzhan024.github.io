@@ -1,3 +1,4 @@
+import { scanBlogs } from './blogs.mjs'
 import { readFileSync, existsSync } from 'node:fs'
 import { loadContent, visibleSections } from '../src/content.js'
 
@@ -7,6 +8,7 @@ try {
     if (url && !/^(https?:)?\/\//.test(url) && !existsSync('public/' + url.replace(/^\/+/, '')))
       throw new Error('Missing local file in public/: ' + url)
   }
+  console.log(data.journal.title, scanBlogs().index.length, 'published')
   console.log(
     visibleSections(data)
       .map((s) => s.title + ' (' + s.items.length + ')')

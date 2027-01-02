@@ -8,7 +8,7 @@ export async function loadContent(readJSON) {
     }
   }
 
-  const data = await read('content.json')
+  const [data, journal] = await Promise.all([read('content.json'), read('beyond-research.json')])
   if (!Array.isArray(data?.sections)) throw new Error('content.json — sections must be an array')
   const sources = {}
   const sections = await Promise.all(
@@ -20,7 +20,7 @@ export async function loadContent(readJSON) {
       return read(entry)
     })
   )
-  return validate({ ...data, sections }, sources)
+  return validate({ ...data, sections, journal }, sources)
 }
 
 export function validate(data, sources = {}) {
@@ -57,7 +57,16 @@ export function validate(data, sources = {}) {
   if (data.profile.photo?.src && !safeUrl(data.profile.photo.src)) fail('Invalid profile.photo.src')
   list(data.profile.bio, 'profile.bio', required)
   links(data.profile.links, 'profile.links')
-  const ids = new Set(['top', 'about', 'root', 'nav', 'popup', 'modal-body', 'modal-title'])
+  const ids = new Set([
+    'beyond-research',
+    'top',
+    'about',
+    'root',
+    'nav',
+    'popup',
+    'modal-body',
+    'modal-title',
+  ])
   list(data.sections, 'sections', (section, path) => {
     if (sources[path]) path = sources[path]
     required(section?.title, path + '.title')
@@ -104,6 +113,10 @@ export function validate(data, sources = {}) {
       links(item.links ?? [], key + '.links')
     })
   })
+  const journal = data.journal
+  const source = 'beyond-research.json'
+  for (const key of ['title', 'intro', 'home', 'back', 'empty', 'missing', 'loading', 'error'])
+    required(journal?.[key], source + '.' + key)
   return data
 }
 

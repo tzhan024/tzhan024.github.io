@@ -1,4 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
+import {
+  Link as RouterLink,
+  Outlet,
+  useLocation,
+  useMatch,
+  useOutletContext,
+  useParams,
+} from 'react-router-dom'
 import { createPortal } from 'react-dom'
 import { Icons, Icon } from './Icons'
 import { CV, Link, Section, Text } from './Sections'
@@ -53,6 +61,8 @@ function Header({ data, sections, open }) {
     }
   })
   const header = useRef(null)
+  const beyond = !!useMatch('/beyond-research/*')
+  const { hash } = useLocation()
   useEffect(() => {
     document.documentElement.classList.toggle('dark', dark)
     document.querySelector('meta[name="theme-color"]').content = dark ? '#10131b' : '#ffffff'
@@ -63,6 +73,7 @@ function Header({ data, sections, open }) {
     }
   }, [dark])
   useEffect(() => {
+    if (beyond) return
     const wide = matchMedia('(min-width:1150px)')
     const work = sections.map((section) => document.getElementById(section.id))
     function update() {
@@ -91,7 +102,7 @@ function Header({ data, sections, open }) {
       window.removeEventListener('resize', update)
       window.removeEventListener('hashchange', update)
     }
-  }, [sections])
+  }, [sections, beyond, hash])
   useEffect(() => {
     if (!menu) return
     const dismiss = (e) => {
@@ -105,6 +116,8 @@ function Header({ data, sections, open }) {
     }
   }, [menu])
   const links = [{ id: 'about', title: ui.about }, ...sections.filter((s) => s.nav !== false)]
+  const contact = links.findIndex((s) => s.id === 'contact')
+  links.splice(contact < 0 ? links.length : contact, 0, { title: data.journal.title, page: true })
   const cvButton = (
     <>
       <Icon name="cv" />
@@ -125,14 +138,22 @@ function Header({ data, sections, open }) {
         </button>
         <nav id="nav" aria-label={ui.navigation} className={menu ? 'open' : ''}>
           {links.map((s) => (
-            <a
-              key={s.id}
-              href={'#' + s.id}
-              aria-current={active === s.id ? 'location' : undefined}
+            <RouterLink
+              key={s.id || 'journal'}
+              to={s.page ? '/beyond-research/' : '/#' + s.id}
+              aria-current={
+                s.page
+                  ? beyond
+                    ? 'page'
+                    : undefined
+                  : !beyond && active === s.id
+                    ? 'location'
+                    : undefined
+              }
               onClick={() => setMenu(false)}
             >
               {s.nav || s.title}
-            </a>
+            </RouterLink>
           ))}
         </nav>
         <div className="actions" onClick={() => setMenu(false)}>
@@ -211,19 +232,38 @@ export default function App({ data, sections }) {
     <>
       <Icons />
       <Header sections={sections} data={data} open={open} />
-      <main className="wrap">
-        <Profile profile={profile} ui={ui} />
-        <div className="work">
-          {sections.map((s) => (
-            <Section key={s.id} section={s} profile={profile} ui={ui} open={open} />
-          ))}
-        </div>
-      </main>
+      <Outlet context={{ data, sections, open }} />
       <footer className="wrap">
         <span>{format(site.footer, profile)}</span>
         <a href="#top">{ui.backToTop}</a>
       </footer>
       {modal && <Dialog modal={modal} close={close} ui={ui} />}
     </>
+  )
+}
+
+export function Home() {
+  const { data, sections, open } = useOutletContext()
+  const { profile, ui } = data
+  const { sectionId } = useParams()
+  const { hash, key } = useLocation()
+  useEffect(() => {
+    document.title = data.site.title
+    const target = hash.slice(1) || sectionId
+    const section = sections.find((s) => s.id === target || s.aliases?.includes(target))
+    const frame = requestAnimationFrame(() => {
+      document.getElementById(section?.id ?? 'top')?.scrollIntoView({ behavior: 'instant' })
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [data, sections, hash, sectionId, key])
+  return (
+    <main className="wrap">
+      <Profile profile={profile} ui={ui} />
+      <div className="work">
+        {sections.map((s) => (
+          <Section key={s.id} section={s} profile={profile} ui={ui} open={open} />
+        ))}
+      </div>
+    </main>
   )
 }
